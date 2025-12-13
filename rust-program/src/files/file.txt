@@ -1,0 +1,5 @@
+"The character 'a' was not found in your input."Takes input from the user
+Handles empty input
+✔️ Prints meaningful messages
+✔️ Uses safe parsing + string trimming
+✔️ Looks clean and easy to understand
