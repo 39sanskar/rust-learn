@@ -1,0 +1,4 @@
+/target/
+
+# ignore all non-Rust files in src/
+
